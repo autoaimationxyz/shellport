@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Shellport</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:"/>
+
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./node_modules/@fontsource/jetbrains-mono/400.css">
+    <link rel="stylesheet" href="./node_modules/@fontsource/jetbrains-mono/700.css">
+    <link rel="stylesheet" href="./node_modules/@xterm/xterm/css/xterm.css">
+    <link rel="stylesheet" href="./styles/terminal.css">
+</head>
+<body>
+    <div id="title">
+        <div id="back-logo">
+            <img src="./assets/system-ui/chevron_left.svg" alt="back">
+        </div>
+        <p id="title-text">Connecting</p>
+    </div>
+    <div id="contents"></div>
+    <div id="context-menu"></div>
+    <div id="terminal-container">
+        <div id="terminal"></div>
+    </div>
+
+    <div id="dialog">
+        <div id="dialog-box">
+            <p id="dialog-label"></p>
+            <input id="dialog-input" type="text" spellcheck="false">
+            <div id="dialog-buttons">
+                <button id="dialog-cancel">Cancel</button>
+                <button id="dialog-ok">OK</button>
+            </div>
+        </div>
+    </div>
+    <div id="toast"></div>
+
+    <script src="./node_modules/@xterm/xterm/lib/xterm.js"></script>
+    <script src="./node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+    <script src="./src/index.js"></script>
+    <script src="./src/terminal.js"></script>
+</body>
+</html>

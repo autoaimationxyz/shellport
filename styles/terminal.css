@@ -1,0 +1,31 @@
+#terminal-container {
+    display: none;
+}
+
+.terminal-shown > #terminal-container {
+    display: block;
+    box-sizing: border-box;
+
+    width: 100vw;
+    height: 40vh;
+    padding: 6px 0 6px 8px;
+
+    background-color: #1E1E1E;
+}
+
+#terminal {
+    width: 100%;
+    height: 100%;
+}
+
+.terminal-shown {
+    overflow-x: hidden;
+}
+
+/* styles.css sets a UI font on every element (`*`). Inside the terminal,
+   every element (including xterm's hidden character-measuring element)
+   must use the same monospace font that src/terminal.js gives xterm. */
+#terminal,
+#terminal * {
+    font-family: 'JetBrains Mono', monospace;
+}
